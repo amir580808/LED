@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=GND Pin=F1-1
+Removed Pin From Net: NetName=VCC Pin=F1-2
+Removed Member From Class: ClassName=LED_Sheet Member=F1
+Added Component: Designator=T1(2Pin_Terminal)
+Added Pin To Net: NetName=GND Pin=T1-1
+Added Pin To Net: NetName=VCC Pin=T1-2
+Added Member To Class: ClassName=LED_Sheet Member=Component T1 2Pin_Terminal

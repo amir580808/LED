@@ -1,0 +1,3 @@
+Added Pin To Net: NetName=VCC Pin=F1-2
+Added Net: Name=VCC
+Added Rule: Name=Schematic Supply Nets_3

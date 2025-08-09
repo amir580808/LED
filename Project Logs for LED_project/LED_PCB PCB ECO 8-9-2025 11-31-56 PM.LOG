@@ -1,0 +1,22 @@
+Added Component: Designator=D1(LED_SMD_0603)
+Add component (AddParameter): Name = "USB1"; Value = "https://eshop.eca.ir/led-smd/19041-smd-led-%D9%82%D8%B1%D9%85%D8%B2-%D9%BE%DA%A9%DB%8C%D8%AC-0603-.html"; VariantName = "[No Variations]"
+Added Component: Designator=D2(LED_SMD_0603)
+Add component (AddParameter): Name = "USB1"; Value = "https://eshop.eca.ir/led-smd/19041-smd-led-%D9%82%D8%B1%D9%85%D8%B2-%D9%BE%DA%A9%DB%8C%D8%AC-0603-.html"; VariantName = "[No Variations]"
+Added Component: Designator=F1(PHOENIX_1888687)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1888687/Phoenix+Contact/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1888687"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1888687/Phoenix+Contact/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SUB1"; Value = "https://roboeq.ir/products/detail/1505002/???????-??????-????-2-???/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1(RES0603)
+Added Component: Designator=R2(RES0603)
+Added Pin To Net: NetName=GND Pin=D1-1
+Added Pin To Net: NetName=GND Pin=D2-1
+Added Pin To Net: NetName=GND Pin=F1-1
+Added Net: Name=GND
+Added Class: Name=LED_Sheet
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2
